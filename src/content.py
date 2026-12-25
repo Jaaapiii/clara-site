@@ -13,7 +13,7 @@ L = {
     "Quello che scrivi con la tastiera non viene salvato né inviato a nessuno. Le impostazioni restano sul tuo dispositivo.")
   + h("Se mi scrivi un’email") + p(f"Se scrivi a {M}, uso il tuo indirizzo e i dati sul dispositivo solo per risponderti e capire il problema. Quando la conversazione è conclusa, cancello le email.")
   + h("Questo sito") + p("Non usa cookie né tracciamenti. È ospitato da GitHub, che registra l’indirizzo IP di chi lo visita per motivi di sicurezza.")
-  + p('Ultimo aggiornamento: <time datetime="2026-12-25">25 dicembre 2026</time>')),
+  + p('Ultimo aggiornamento: <time datetime="2026-12-26">26 dicembre 2026</time>')),
  support=("Assistenza per Clara",
   h("Scrivimi") + p("Se un tasto ha il nome sbagliato, qualcosa è scomodo o manca la tua lingua, scrivimi:") + B
   + p("Se puoi, indica il modello del dispositivo e la versione di iOS o iPadOS. Il pulsante «Scrivimi un’email» nell’app li aggiunge da solo.")
@@ -36,7 +36,7 @@ L = {
     "What you type with the keyboard is not saved or sent to anyone. Your settings stay on your device.")
   + h("If you email me") + p(f"If you write to {M}, I use your address and the device details only to reply and to understand the problem. When the conversation is over, I delete the emails.")
   + h("This website") + p("It uses no cookies and no tracking. It is hosted by GitHub, which logs visitors’ IP addresses for security purposes.")
-  + p('Last updated: <time datetime="2026-12-25">December 25, 2026</time>')),
+  + p('Last updated: <time datetime="2026-12-26">December 26, 2026</time>')),
  support=("Clara support",
   h("Write to me") + p("If a key has the wrong name, something is awkward to use or your language is missing, write to me:") + B
   + p("If you can, include your device model and your iOS or iPadOS version. The “Email me” button in the app adds them for you.")
@@ -59,7 +59,7 @@ L = {
     "Ce que vous écrivez avec le clavier n’est ni enregistré ni envoyé à qui que ce soit. Les réglages restent sur votre appareil.")
   + h("Si vous m’écrivez un e-mail") + p(f"Si vous écrivez à {M}, j’utilise votre adresse et les informations sur l’appareil uniquement pour vous répondre et comprendre le problème. Une fois la conversation terminée, je supprime les e-mails.")
   + h("Ce site") + p("Il n’utilise ni cookies ni traceurs. Il est hébergé par GitHub, qui enregistre l’adresse IP des visiteurs pour des raisons de sécurité.")
-  + p('Dernière mise à jour : <time datetime="2026-12-25">25 décembre 2026</time>')),
+  + p('Dernière mise à jour : <time datetime="2026-12-26">26 décembre 2026</time>')),
  support=("Assistance pour Clara",
   h("Écrivez-moi") + p("Si une touche porte un nom incorrect, si quelque chose est peu pratique ou si votre langue manque, écrivez-moi :") + B
   + p("Si possible, indiquez le modèle de l’appareil et la version d’iOS ou d’iPadOS. Le bouton « Écrivez-moi un e-mail » de l’app les ajoute automatiquement.")
@@ -82,7 +82,7 @@ L = {
     "Was du mit der Tastatur schreibst, wird weder gespeichert noch an jemanden gesendet. Die Einstellungen bleiben auf deinem Gerät.")
   + h("Wenn du mir eine E-Mail schreibst") + p(f"Wenn du an {M} schreibst, verwende ich deine Adresse und die Angaben zum Gerät nur, um dir zu antworten und das Problem zu verstehen. Wenn die Unterhaltung abgeschlossen ist, lösche ich die E-Mails.")
   + h("Diese Website") + p("Sie verwendet keine Cookies und kein Tracking. Sie wird von GitHub gehostet. GitHub speichert aus Sicherheitsgründen die IP-Adressen der Besuche.")
-  + p('Zuletzt aktualisiert: <time datetime="2026-12-25">25. Dezember 2026</time>')),
+  + p('Zuletzt aktualisiert: <time datetime="2026-12-26">26. Dezember 2026</time>')),
  support=("Hilfe zu Clara",
   h("Schreib mir") + p("Wenn eine Taste falsch benannt ist, etwas umständlich ist oder deine Sprache fehlt, schreib mir:") + B
   + p("Gib wenn möglich das Gerätemodell und die Version von iOS oder iPadOS an. Die Taste „Schreib mir eine E-Mail“ in der App fügt beides automatisch hinzu.")
@@ -105,7 +105,7 @@ L = {
     "Lo que escribes con el teclado no se guarda ni se envía a nadie. Los ajustes se quedan en tu dispositivo.")
   + h("Si me escribes un correo") + p(f"Si escribes a {M}, uso tu dirección y los datos del dispositivo solo para responderte y entender el problema. Cuando la conversación termina, borro los correos.")
   + h("Este sitio web") + p("No usa cookies ni rastreo. Está alojado en GitHub, que registra la dirección IP de quienes lo visitan por motivos de seguridad.")
-  + p('Última actualización: <time datetime="2026-12-25">25 de diciembre de 2026</time>')),
+  + p('Última actualización: <time datetime="2026-12-26">26 de diciembre de 2026</time>')),
  support=("Ayuda de Clara",
   h("Escríbeme") + p("Si una tecla tiene un nombre incorrecto, algo resulta incómodo o falta tu idioma, escríbeme:") + B
   + p("Si puedes, indica el modelo del dispositivo y la versión de iOS o iPadOS. El botón «Escríbeme un correo» de la app los añade automáticamente.")
