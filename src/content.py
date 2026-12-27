@@ -24,8 +24,8 @@ L = {
   + h("Dettare") + p("Clara non ha la dettatura. Usa il tasto Avvia dettatura, quello con il microfono, se il tuo iPhone lo mostra sotto la tastiera. Altrimenti passa alla tastiera di Apple.")),
  accessibility=("Accessibilità di Clara",
   p("Clara è una tastiera per iPhone e iPad pensata a partire dalle persone con ipovisione.")
-  + h("Cosa funziona") + ul("Lettere e simboli hanno un contrasto di almeno 7:1 con il tasto, in tutti i temi.", "Puoi scegliere colori, altezza dei tasti, dimensione delle lettere e grassetto.", "Gli accenti hanno i loro tasti: non serve tenere premuta una lettera.", "Su iPhone, con VoiceOver, ho provato la scrittura, le maiuscole e il passaggio ai simboli.")
-  + h("Cosa non ho ancora provato") + ul("VoiceOver su iPad, nelle impostazioni della tastiera, con gli accenti e nelle lingue diverse dall’italiano.", "Controllo vocale.")
+  + h("Cosa funziona") + ul("Lettere e simboli hanno un contrasto di almeno 7:1 con il tasto, in tutti i temi.", "Puoi scegliere colori, altezza dei tasti, dimensione delle lettere e grassetto.", "Gli accenti hanno i loro tasti: non serve tenere premuta una lettera.", "Su iPhone ho provato la tastiera italiana con VoiceOver: scrivere, cancellare, spostare il cursore, usare maiuscole, simboli e accenti, cambiare le impostazioni e passare a un’altra tastiera.")
+  + h("Cosa non ho ancora provato") + ul("VoiceOver su un iPad e, su iPhone, con le tastiere nelle altre lingue.", "Controllo vocale.")
   + h("I limiti") + ul("Nei campi delle password e in alcuni campi per i numeri di telefono compare la tastiera di Apple.", "Clara non ha suggerimenti, correzione automatica né dettatura.", "Su iPhone in orizzontale i tasti sono più bassi.")
   + h("Segnala un problema") + p("Se qualcosa ti impedisce di usare Clara, scrivimi:") + B)),
 
@@ -47,8 +47,8 @@ L = {
   + h("Dictate") + p("Clara has no dictation. Use the Dictate key, the one with the microphone, if your iPhone shows it below the keyboard. Otherwise, switch to the Apple keyboard.")),
  accessibility=("Clara accessibility",
   p("Clara is a keyboard for iPhone and iPad, designed starting from people with low vision.")
-  + h("What works") + ul("Letters and symbols have a contrast of at least 7:1 with their key, in every theme.", "You can choose colors, key height, letter size and bold letters.", "Accented letters have their own keys: you don’t need to hold down a letter.", "On iPhone, with VoiceOver, I have tested typing, capital letters and switching to symbols.")
-  + h("What I haven’t tested yet") + ul("VoiceOver on iPad, in the keyboard settings, with accented letters and in languages other than Italian.", "Voice Control.")
+  + h("What works") + ul("Letters and symbols have a contrast of at least 7:1 with their key, in every theme.", "You can choose colors, key height, letter size and bold letters.", "Accented letters have their own keys: you don’t need to hold down a letter.", "On iPhone, I have tested the Italian keyboard with VoiceOver: typing, deleting, moving the cursor, using capital letters, symbols and accented letters, changing the settings and switching to another keyboard.")
+  + h("What I haven’t tested yet") + ul("VoiceOver on an iPad and, on iPhone, with the keyboards in the other languages.", "Voice Control.")
   + h("Limits") + ul("In password fields and some phone number fields, the Apple keyboard appears.", "Clara has no suggestions, autocorrection or dictation.", "On iPhone in landscape, the keys are shorter.")
   + h("Report a problem") + p("If something stops you from using Clara, write to me:") + B)),
 
@@ -70,8 +70,8 @@ L = {
   + h("Dicter") + p("Clara ne propose pas la dictée. Utilisez la touche Dicter, celle avec le micro, si votre iPhone l’affiche sous le clavier. Sinon, passez au clavier d’Apple.")),
  accessibility=("Accessibilité de Clara",
   p("Clara est un clavier pour iPhone et iPad, conçu en partant des personnes malvoyantes.")
-  + h("Ce qui fonctionne") + ul("Les lettres et les symboles ont un contraste d’au moins 7:1 avec la touche, dans tous les thèmes.", "Vous pouvez choisir les couleurs, la hauteur des touches, la taille des lettres et le gras.", "Les lettres accentuées ont leurs propres touches : pas besoin de maintenir une lettre appuyée.", "Sur iPhone, avec VoiceOver, j’ai testé la saisie, les majuscules et le passage aux symboles.")
-  + h("Ce que je n’ai pas encore testé") + ul("VoiceOver sur iPad, dans les réglages du clavier, avec les lettres accentuées et dans les langues autres que l’italien.", "Contrôle vocal.")
+  + h("Ce qui fonctionne") + ul("Les lettres et les symboles ont un contraste d’au moins 7:1 avec la touche, dans tous les thèmes.", "Vous pouvez choisir les couleurs, la hauteur des touches, la taille des lettres et le gras.", "Les lettres accentuées ont leurs propres touches : pas besoin de maintenir une lettre appuyée.", "Sur iPhone, j’ai testé le clavier italien avec VoiceOver : écrire, effacer, déplacer le curseur, utiliser les majuscules, les symboles et les lettres accentuées, modifier les réglages et passer à un autre clavier.")
+  + h("Ce que je n’ai pas encore testé") + ul("VoiceOver sur un iPad et, sur iPhone, avec les claviers dans les autres langues.", "Contrôle vocal.")
   + h("Les limites") + ul("Dans les champs de mot de passe et certains champs de numéro de téléphone, le clavier d’Apple apparaît.", "Clara n’a ni suggestions, ni correction automatique, ni dictée.", "Sur iPhone en mode paysage, les touches sont moins hautes.")
   + h("Signaler un problème") + p("Si quelque chose vous empêche d’utiliser Clara, écrivez-moi :") + B)),
 
@@ -93,8 +93,8 @@ L = {
   + h("Diktieren") + p("Clara hat keine Diktierfunktion. Verwende die Taste Diktieren, die mit dem Mikrofon, wenn dein iPhone sie unter der Tastatur anzeigt. Wechsle sonst zur Apple-Tastatur.")),
  accessibility=("Barrierefreiheit von Clara",
   p("Clara ist eine Tastatur für iPhone und iPad. Ausgangspunkt der Gestaltung sind Menschen mit Sehbehinderung.")
-  + h("Was funktioniert") + ul("Buchstaben und Symbole haben in allen Farbschemata einen Kontrast von mindestens 7:1 zur Taste.", "Du kannst Farben, Tastenhöhe, Buchstabengröße und Fettschrift wählen.", "Umlaute, ß und Buchstaben mit Akzent haben eigene Tasten: Du musst keinen Buchstaben gedrückt halten.", "Auf dem iPhone habe ich mit VoiceOver das Schreiben, die Großbuchstaben und den Wechsel zu den Symbolen getestet.")
-  + h("Was ich noch nicht getestet habe") + ul("VoiceOver auf dem iPad, in den Einstellungen der Tastatur, bei Buchstaben mit Akzent und in anderen Sprachen als Italienisch.", "Sprachsteuerung.")
+  + h("Was funktioniert") + ul("Buchstaben und Symbole haben in allen Farbschemata einen Kontrast von mindestens 7:1 zur Taste.", "Du kannst Farben, Tastenhöhe, Buchstabengröße und Fettschrift wählen.", "Umlaute, ß und Buchstaben mit Akzent haben eigene Tasten: Du musst keinen Buchstaben gedrückt halten.", "Auf dem iPhone habe ich die italienische Tastatur mit VoiceOver getestet: schreiben, löschen, den Cursor bewegen, Großbuchstaben, Symbole und Buchstaben mit Akzent verwenden, die Einstellungen ändern und zu einer anderen Tastatur wechseln.")
+  + h("Was ich noch nicht getestet habe") + ul("VoiceOver auf einem iPad und, auf dem iPhone, mit den Tastaturen in den anderen Sprachen.", "Sprachsteuerung.")
   + h("Einschränkungen") + ul("In Passwortfeldern und manchen Feldern für Telefonnummern erscheint die Apple-Tastatur.", "Clara hat keine Vorschläge, keine Autokorrektur und keine Diktierfunktion.", "Auf dem iPhone im Querformat sind die Tasten niedriger.")
   + h("Ein Problem melden") + p("Wenn dich etwas daran hindert, Clara zu benutzen, schreib mir:") + B)),
 
@@ -116,8 +116,8 @@ L = {
   + h("Dictar") + p("Clara no tiene dictado. Usa la tecla Dictar, la del micrófono, si tu iPhone la muestra debajo del teclado. Si no, cambia al teclado de Apple.")),
  accessibility=("Accesibilidad de Clara",
   p("Clara es un teclado para iPhone y iPad pensado a partir de las personas con baja visión.")
-  + h("Qué funciona") + ul("Las letras y los símbolos tienen un contraste de al menos 7:1 con la tecla, en todos los temas.", "Puedes elegir los colores, la altura de las teclas, el tamaño de las letras y la negrita.", "Las letras acentuadas tienen sus propias teclas: no hace falta mantener pulsada una letra.", "En el iPhone, con VoiceOver, he probado la escritura, las mayúsculas y el cambio a los símbolos.")
-  + h("Qué no he probado todavía") + ul("VoiceOver en el iPad, en los ajustes del teclado, con las letras acentuadas y en idiomas distintos del italiano.", "Control por voz.")
+  + h("Qué funciona") + ul("Las letras y los símbolos tienen un contraste de al menos 7:1 con la tecla, en todos los temas.", "Puedes elegir los colores, la altura de las teclas, el tamaño de las letras y la negrita.", "Las letras acentuadas tienen sus propias teclas: no hace falta mantener pulsada una letra.", "En el iPhone he probado el teclado italiano con VoiceOver: escribir, borrar, mover el cursor, usar mayúsculas, símbolos y letras acentuadas, cambiar los ajustes y pasar a otro teclado.")
+  + h("Qué no he probado todavía") + ul("VoiceOver en un iPad y, en el iPhone, con los teclados en los otros idiomas.", "Control por voz.")
   + h("Los límites") + ul("En los campos de contraseña y en algunos campos de número de teléfono aparece el teclado de Apple.", "Clara no tiene sugerencias, corrección automática ni dictado.", "En el iPhone en horizontal, las teclas son más bajas.")
   + h("Informar de un problema") + p("Si algo te impide usar Clara, escríbeme:") + B)),
 }
