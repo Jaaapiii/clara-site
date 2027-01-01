@@ -8,6 +8,8 @@ SITE = "https://clara.jaaapiii.com"; PAGES = ("guide", "support", "accessibility
 CSP = "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
 # Sul computer un link senza paese apre la pagina americana: per le altre lingue si indica il paese.
 STORE = {l: f"https://apps.apple.com/{c}app/id6852198713" for l, c in dict(it="it/", en="", fr="fr/", de="de/", es="es/").items()}
+# Dimostra a Google Search Console che il sito è di Pippo. Se si toglie, la verifica decade.
+GOOGLE = '<meta name="google-site-verification" content="G2qtk6stJQH_sV_ZkixgQDbJFF7rEe6Imc1fP33N6Yo">\n'
 # La home inglese sta alla radice del sito; /en/ è una copia che rimanda lì con il canonical.
 def url(lang, page="home"):
     return ("/" if lang == "en" else f"/{lang}/") if page == "home" else f"/{lang}/{page}"
@@ -72,7 +74,7 @@ for lang, d in L.items():
     get = f'<p><a class="key" href="{STORE[lang]}">{c["get"]}</a></p>'
     sections = "".join(f"<h2>{t}</h2><p>{x}</p>" + (picture(lang, *img) if img else "") for t, x, img in c["sections"])
     limits = "".join(f"<li>{x}</li>" for x in c["limits"])
-    page = head(lang, c["title"], meta(lang, "home") + '<meta name="apple-itunes-app" content="app-id=6852198713">\n') + f'''<a class="skip" href="#main">{d["skip"]}</a>
+    page = head(lang, c["title"], meta(lang, "home") + '<meta name="apple-itunes-app" content="app-id=6852198713">\n' + (GOOGLE if lang == "en" else "")) + f'''<a class="skip" href="#main">{d["skip"]}</a>
 <header>
 <p class="brand">{LOGO}Clara</p>
 <nav aria-label="{d["pages"]}"><ul>{nav}</ul></nav>
